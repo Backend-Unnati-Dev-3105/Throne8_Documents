@@ -1,0 +1,404 @@
+# MERN Stack Interview Topics (400 Topics)
+
+Yeh list MERN (MongoDB, Express, React, Node.js) stack ke interviews mein commonly poochhe jaane waale topics ko cover karti hai, JavaScript basics se lekar advanced concepts tak.
+
+- 1. Closures
+- 2. JWT Tokens
+- 3. Promises
+- 4. Async/Await
+- 5. Event Loop
+- 6. Callbacks
+- 7. Hoisting
+- 8. Scope Chain
+- 9. this Keyword
+- 10. Prototypes
+- 11. Inheritance
+- 12. Modules (CommonJS vs ES6)
+- 13. Arrow Functions
+- 14. Destructuring
+- 15. Spread Operator
+- 16. Rest Parameters
+- 17. Template Literals
+- 18. Let vs Var vs Const
+- 19. Strict Mode
+- 20. IIFE
+- 21. Currying
+- 22. Debouncing
+- 23. Throttling
+- 24. Error Handling (try/catch)
+- 25. SetTimeout vs SetInterval
+- 26. Buffer in Node.js
+- 27. Streams in Node.js
+- 28. Event Emitters
+- 29. Path Module
+- 30. FS Module
+- 31. HTTP Module
+- 32. Cluster Module
+- 33. Process Object
+- 34. Global Object
+- 35. NPM vs Yarn
+- 36. Package.json
+- 37. Middleware in Express
+- 38. Routing in Express
+- 39. Body Parser
+- 40. CORS
+- 41. Helmet
+- 42. Express Router
+- 43. Error Handling Middleware
+- 44. RESTful APIs
+- 45. CRUD Operations
+- 46. Mongoose Schemas
+- 47. MongoDB Connections
+- 48. Aggregation Pipeline
+- 49. Population in Mongoose
+- 50. Virtuals in Mongoose
+- 51. Sessions vs JWT
+- 52. bcrypt for Password Hashing
+- 53. Passport.js Strategies
+- 54. OAuth Integration
+- 55. Environment Variables (dotenv)
+- 56. Nodemon
+- 57. PM2 for Process Management
+- 58. Logging with Winston
+- 59. Validation with Joi
+- 60. File Upload with Multer
+- 61. Socket.io for Real-time
+- 62. WebSockets Basics
+- 63. Rate Limiting
+- 64. Pagination in APIs
+- 65. Query Parameters
+- 66. Request/Response Objects
+- 67. Status Codes
+- 68. JSON Web Tokens Structure
+- 69. Token Expiration
+- 70. Refresh Tokens
+- 71. Middleware Chaining
+- 72. Async Middleware Handler
+- 73. Database Indexes
+- 74. Transactions in MongoDB
+- 75. Connection Pooling
+- 76. ObjectId in MongoDB
+- 77. Queries with findOneAndUpdate
+- 78. Upsert Operations
+- 79. Regular Expressions in JS
+- 80. Array Methods (map, filter, reduce)
+- 81. Object Methods (keys, values, entries)
+- 82. JSON Parsing/Stringifying
+- 83. Date Handling
+- 84. URL Module
+- 85. Querystring Module
+- 86. Crypto Module
+- 87. Zlib for Compression
+- 88. Child Process
+- 89. REPL in Node.js
+- 90. Debugging with Node Inspector
+- 91. Performance Profiling
+- 92. Memory Leaks
+- 93. Garbage Collection
+- 94. V8 Engine Basics
+- 95. CommonJS Require
+- 96. ES6 Import/Export
+- 97. Dynamic Imports
+- 98. Proxy Objects
+- 99. Reflect API
+- 100. Generators
+- 101. MongoDB Introduction
+- 102. NoSQL vs SQL
+- 103. Document Model
+- 104. BSON Format
+- 105. Collections
+- 106. Databases
+- 107. CRUD Operations
+- 108. Insert Operations
+- 109. Find Queries
+- 110. Update Operations
+- 111. Delete Operations
+- 112. Query Selectors
+- 113. Projection
+- 114. Limiting Results
+- 115. Sorting Documents
+- 116. Aggregation Framework
+- 117. Pipeline Stages
+- 118. $match Stage
+- 119. $group Stage
+- 120. $project Stage
+- 121. $sort Stage
+- 122. $limit Stage
+- 123. $unwind Stage
+- 124. $lookup Stage
+- 125. Indexes Basics
+- 126. Single Field Indexes
+- 127. Compound Indexes
+- 128. Multikey Indexes
+- 129. Text Indexes
+- 130. Geospatial Indexes
+- 131. Hashed Indexes
+- 132. TTL Indexes
+- 133. Partial Indexes
+- 134. Sparse Indexes
+- 135. Index Properties
+- 136. Index Planning
+- 137. Explain Plans
+- 138. Covering Indexes
+- 139. Index Intersection
+- 140. Connection URI Format
+- 141. Replica Sets
+- 142. Primary-Secondary Replication
+- 143. Arbiter Nodes
+- 144. Read Preferences
+- 145. Write Concerns
+- 146. Sharding Basics
+- 147. Shard Keys
+- 148. Range-Based Sharding
+- 149. Hashed Sharding
+- 150. Zone Sharding
+- 151. Config Servers
+- 152. Mongos Router
+- 153. Transactions
+- 154. Multi-Document Transactions
+- 155. ACID Properties
+- 156. Change Streams
+- 157. Capped Collections
+- 158. GridFS
+- 159. Storage Engines
+- 160. WiredTiger Engine
+- 161. In-Memory Engine
+- 162. Backup Strategies
+- 163. Mongodump
+- 164. Mongorestore
+- 165. Oplog
+- 166. Journaling
+- 167. Data Modeling
+- 168. Embedded Documents
+- 169. References
+- 170. Normalization vs Denormalization
+- 171. Schema Design Patterns
+- 172. One-to-One Relationships
+- 173. One-to-Many Relationships
+- 174. Many-to-Many Relationships
+- 175. Array of Embedded Documents
+- 176. Arrays of References
+- 177. Polymorphic Patterns
+- 178. Bucketing Patterns
+- 179. Attribute Pattern
+- 180. Subset Pattern
+- 181. Computed Pattern
+- 182. MongoDB Atlas
+- 183. Cluster Tiers
+- 184. Shared Clusters
+- 185. Dedicated Clusters
+- 186. Serverless Instances
+- 187. Atlas Search
+- 188. Atlas Data Lake
+- 189. Atlas Charts
+- 190. Monitoring Metrics
+- 191. Performance Profiling
+- 192. Query Optimization
+- 193. Slow Query Logging
+- 194. Profiler
+- 195. Aggregation Optimization
+- 196. Index Hints
+- 197. Collation
+- 198. Case Insensitive Searches
+- 199. Regular Expression Queries
+- 200. Validation Rules
+- 201. Mongoose Introduction
+- 202. ODM vs ORM
+- 203. Installation and Setup
+- 204. Connecting to MongoDB
+- 205. Schema Definition
+- 206. Model Creation
+- 207. Instance Methods
+- 208. Static Methods
+- 209. Virtual Properties
+- 210. Getters and Setters
+- 211. Middleware (Pre/Post Hooks)
+- 212. Query Building
+- 213. find() Method
+- 214. findOne() Method
+- 215. findById() Method
+- 216. Updating Documents
+- 217. save() vs updateOne()
+- 218. remove() and deleteOne()
+- 219. Population Basics
+- 220. populate() Options
+- 221. Deep Population
+- 222. RefPath for Dynamic Refs
+- 223. Discriminators
+- 224. Subdocuments (Embedded)
+- 225. Schema Types (String, Number, etc.)
+- 226. Required Fields
+- 227. Default Values
+- 228. Validation (Built-in)
+- 229. Custom Validators
+- 230. Enum Validation
+- 231. Match Regex Validation
+- 232. Min/Max Validation
+- 233. Indexes in Schemas
+- 234. Compound Indexes
+- 235. Unique Indexes
+- 236. Sparse Indexes
+- 237. TTL Indexes in Mongoose
+- 238. Connection Options
+- 239. Multiple Connections
+- 240. Error Handling in Mongoose
+- 241. CastError
+- 242. ValidationError
+- 243. MongooseError Types
+- 244. Aggregate Queries
+- 245. Pipeline in Mongoose
+- 246. Transactions with Mongoose
+- 247. Session Management
+- 248. ObjectId Handling
+- 249. toObject() and toJSON()
+- 250. Timestamps Plugin
+- 251. UpdatedAt/createdAt
+- 252. Plugins (Third-party)
+- 253. Mongoose Paginate
+- 254. Auto-increment
+- 255. Hooks Execution Order
+- 256. Async Hooks
+- 257. Schema Compilation
+- 258. Discriminator Keys
+- 259. Mixed Schema Type
+- 260. Map Schema Type
+- 261. Decimal128 Type
+- 262. UUID Type
+- 263. Query Caching
+- 264. Lean Queries
+- 265. Select Fields
+- 266. Exclude Fields
+- 267. Sort Options
+- 268. Limit and Skip
+- 269. Count Documents
+- 270. Distinct Queries
+- 271. Regular Expressions in Queries
+- 272. Geospatial Queries
+- 273. Near Queries
+- 274. Within Queries
+- 275. Text Search
+- 276. Schema Versioning
+- 277. Migration Strategies
+- 278. Connection Pooling
+- 279. Reconnection Logic
+- 280. Debugging Mongoose
+- 281. Logging Queries
+- 282. Profile Queries
+- 283. Mongoose with Express
+- 284. API Routes Integration
+- 285. CRUD Controllers
+- 286. Error Middleware for Mongoose
+- 287. Validation in Routes
+- 288. Async/Await with Models
+- 289. Promises in Mongoose
+- 290. Bluebird Integration
+- 291. Mongoose with TypeScript
+- 292. Interfaces for Schemas
+- 293. Type Definitions
+- 294. Hydrated Documents
+- 295. Document Arrays
+- 296. Push/Pull Operations
+- 297. AddToSet
+- 298. Pop/Unshift
+- 299. Slice Operations
+- 300. Bulk Operations
+- 301. Microservices Architecture in MERN
+- 302. GraphQL with Apollo Server
+- 303. Apollo Client Integration
+- 304. Data Loaders for N+1 Problem
+- 305. Federation in GraphQL
+- 306. Subscriptions with WebSockets
+- 307. Server-Side Rendering (SSR) in React
+- 308. Next.js for MERN Apps
+- 309. Static Site Generation (SSG)
+- 310. Incremental Static Regeneration (ISR)
+- 311. Authentication with NextAuth.js
+- 312. Role-Based Access Control (RBAC)
+- 313. JWT Middleware in Express
+- 314. OAuth2 with Passport.js
+- 315. Multi-Factor Authentication (MFA)
+- 316. Session Management with Redis
+- 317. Rate Limiting with Redis
+- 318. Caching Strategies (Redis/Memcached)
+- 319. Database Sharding in MongoDB
+- 320. Horizontal Scaling with Docker
+- 321. Kubernetes for MERN Deployment
+- 322. CI/CD Pipelines with GitHub Actions
+- 323. Environment-Specific Configurations
+- 324. Logging with ELK Stack
+- 325. Monitoring with Prometheus and Grafana
+- 326. Error Tracking with Sentry
+- 327. Performance Optimization in Node.js
+- 328. Clustering with PM2
+- 329. Load Balancing with Nginx
+- 330. WebSocket Scaling with Socket.io
+- 331. Real-Time Chat Applications
+- 332. File Streaming with GridFS
+- 333. Image Optimization in React
+- 334. Lazy Loading Components
+- 335. Code Splitting in React
+- 336. Redux Toolkit for State Management
+- 337. RTK Query for Data Fetching
+- 338. Context API vs Redux
+- 339. Custom Hooks in React
+- 340. Higher-Order Components (HOCs)
+- 341. Render Props Pattern
+- 342. Error Boundaries
+- 343. Suspense and Concurrent Mode
+- 344. React.memo and useMemo
+- 345. useCallback Optimization
+- 346. Virtual Scrolling with React Window
+- 347. Infinite Scrolling Implementation
+- 348. Drag and Drop with React DnD
+- 349. Animations with Framer Motion
+- 350. Testing with Jest and React Testing Library
+- 351. End-to-End Testing with Cypress
+- 352. Unit Testing Express Routes
+- 353. Integration Testing with Supertest
+- 354. Mocking in Node.js Tests
+- 355. API Documentation with Swagger
+- 356. OpenAPI Specification
+- 357. Versioning REST APIs
+- 358. HATEOAS in APIs
+- 359. Event-Driven Architecture
+- 360. Message Queues with RabbitMQ
+- 361. Kafka Integration in MERN
+- 362. Serverless with AWS Lambda
+- 363. MongoDB Atlas Functions
+- 364. Edge Computing with Vercel
+- 365. Progressive Web Apps (PWAs)
+- 366. Service Workers in React
+- 367. Offline-First Applications
+- 368. Push Notifications
+- 369. WebAssembly in React
+- 370. TypeScript Integration in MERN
+- 371. Generics in TypeScript
+- 372. Interfaces for Props and State
+- 373. Utility Types
+- 374. Advanced Type Guards
+- 375. Module Augmentation
+- 376. Security Best Practices (OWASP Top 10)
+- 377. SQL Injection Prevention in NoSQL
+- 378. XSS Protection in React
+- 379. CSRF Tokens in Express
+- 380. Helmet.js Security Headers
+- 381. Input Sanitization
+- 382. Encryption at Rest
+- 383. Secure File Uploads
+- 384. Docker Compose for MERN Stack
+- 385. Multi-Stage Docker Builds
+- 386. Health Checks in Containers
+- 387. Secrets Management with Docker
+- 388. Blue-Green Deployments
+- 389. Canary Releases
+- 390. A/B Testing in React
+- 391. Analytics with Google Analytics
+- 392. User Tracking with Mixpanel
+- 393. SEO Optimization in React
+- 394. Meta Tags Management
+- 395. Sitemap Generation
+- 396. Internationalization (i18n)
+- 397. React Intl Library
+- 398. RTL Support
+- 399. Accessibility (a11y) in React
+- 400. ARIA Attributes
